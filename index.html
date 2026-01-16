@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>Мебельный салон</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="header">
+  <div class="container header__inner">
+    <div class="logo">LOGO</div>
+
+    <nav class="nav">
+      <a href="#catalog">Catalog</a>
+      <a href="#services">Service</a>
+      <a href="#about">About us</a>
+      <a href="#contacts">Contacts</a>
+    </nav>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="container hero__inner">
+    <div class="hero__content">
+      <h1>Elegant furniture<br>for your home</h1>
+      <p>Create the interior of your dreams</p>
+      <button class="btn">More details</button>
+    </div>
+    <div class="hero__image">
+      <img src="image/hero.jpg" alt="Интерьер">
+    </div>
+  </div>
+</section>
+
+<!-- КАТАЛОГ -->
+<section class="section" id="catalog">
+  <div class="categories">
+  <div class="category active" data-category="all">All</div>
+  <div class="category" data-category="sofa">Sofas</div>
+  <div class="category" data-category="chair">Armchairs</div>
+  <div class="category" data-category="table">Tables</div>
+  <div class="category" data-category="wardrobe">Wardrobes</div>
+</div>
+</section>
+
+<!-- УСЛУГИ -->
+<section class="section gray" id="services">
+  <div class="container">
+    <h2>Our service</h2>
+
+    <div class="services">
+      <div class="service animate">
+        <h3>Interior design</h3>
+        <img src="image/Interior_design.jpg" alt="Шкаф" width="250" class="img-main">
+        <p>Custom solutions to suit your style</p>
+      </div>
+
+      <div class="service animate">
+        <h3>3D visualization</h3>
+        <img src="image/3D_visualization.jpg" alt="Шкаф" width="300" class="img-main">
+        <p>Realistic presentation of the project</p>
+      </div>
+
+      <div class="service animate">
+        <h3>Individual order</h3>
+        <img src="image/Individual_order.jpg" alt="Шкаф" width="250" class="img-main">
+        <p>Furniture according to your measurements</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ПРОЕКТЫ -->
+<section class="section">
+  <div class="container">
+    <h2>Examples of our work</h2>
+
+    <div class="products">
+      <div class="product animate" data-title="Проект гостиной">
+        <img src="image/table_set.avif" alt="Шкаф" width="250" class="img-main">
+        <img src="image/table_set_1.avif" alt="Проект" width="250" class="img-hover">
+        <p><br>SORDA<br>
+          Table set<br>
+          White/dark brown<br>
+          140x78 cm</p>
+      </div>
+
+      <div class="product animate" data-title="Шкаф Modern">
+          <img src="image/cupboard.avif" alt="Шкаф" width="250"class="img-main">
+          <img src="image/cupboard 1.avif" alt="Проект" width="250" class="img-hover">
+          <p><br>BESTÅ<br>
+          Storage combination w glass doors<br>
+          black-brown Selsviken/dark green<br>
+          60x42x193 cm</p>
+      </div>
+
+      <div class="product animate" data-title="Кухня Loft">
+        <img src="image/table.avif" alt="Шкаф" width="250"class="img-main">
+        <img src="image/table 1.avif" alt="Проект" width="250" class="img-hover">
+        <p><br>LALA<br>
+          Table<br>
+          black/ash veneer<br>
+          140x78 cm</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- О НАС -->
+<section class="section gray" id="about">
+  <div class="container about">
+    <div class="about__text animate">
+      <h2>About us</h2>
+      <p>
+        We create high-quality furniture and modern interiors, combining design, functionality, and reliability.
+      </p>
+    </div>
+
+    <div class="about__image">
+      <img src="image/about.jpg" height="350px" alt="О компании">
+    </div>
+  </div>
+</section>
+
+<!-- КОНТАКТЫ -->
+<section class="section" id="contacts">
+  <div class="container contacts">
+    <div class="contacts__info">
+      <h2>Contacts</h2>
+    <a
+      href="https://maps.app.goo.gl/1vRaQkhw9RGBh2td9"
+      target="_blank"
+      rel="noopener"
+        >
+      <p>📍 Dublin, Melville Terrace, 1</p>
+    </a>
+      <p>📞 +7 (900) 123-45-67</p>
+      <p>✉ furnitureinfo@gmail.com</p>
+    </div>
+
+    <form class="contacts__form">
+      <input type="text" placeholder="Your name">
+      <input type="tel" placeholder="Phone">
+      <textarea placeholder="Message"></textarea>
+      <button class="btn">Send</button>
+    </form>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container">
+    © 2026 Furniture salon
+  </div>
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>
